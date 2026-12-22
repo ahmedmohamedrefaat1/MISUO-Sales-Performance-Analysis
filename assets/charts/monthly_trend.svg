@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" role="img" aria-label="Monthly Sales &amp; Realized Revenue Trend (Jul–Dec 2024)">
+  <defs>
+    <style>
+      .title { font: 700 20px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .subtitle { font: 400 13px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; }
+      .label { font: 600 12px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .muted { font: 400 11px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; }
+      .val { font: 700 12px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .kpi-big { font: 700 24px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .kpi-lbl { font: 600 11px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; letter-spacing: 0.6px; }
+    </style>
+  </defs>
+  <rect width="880" height="400" rx="14" fill="#0F172A"/>
+  <rect x="1" y="1" width="878" height="398" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text x="28" y="38" class="title">Monthly Sales &amp; Realized Revenue Trend (Jul–Dec 2024)</text>
+  <text x="28" y="58" class="subtitle">September 2024 accounts for 50.8% of order volume (61 orders, EGP 650K gross / EGP 515K realized). 1 failed order lacks an order date.</text>
+  <rect x="590" y="24" width="12" height="12" rx="3" fill="#38BDF8"/>
+  <text x="608" y="34" class="muted">Gross Recorded Sales</text>
+  <rect x="735" y="24" width="12" height="12" rx="3" fill="#10B981"/>
+  <text x="753" y="34" class="muted">Realized Revenue</text>
+  <line x1="76" y1="330.0" x2="840" y2="330.0" stroke="#334155" stroke-dasharray="4,4"/>
+  <text x="66" y="334.0" text-anchor="end" class="muted">0K</text>
+  <line x1="76" y1="271.2" x2="840" y2="271.2" stroke="#334155" stroke-dasharray="4,4"/>
+  <text x="66" y="275.2" text-anchor="end" class="muted">187K</text>
+  <line x1="76" y1="212.5" x2="840" y2="212.5" stroke="#334155" stroke-dasharray="4,4"/>
+  <text x="66" y="216.5" text-anchor="end" class="muted">374K</text>
+  <line x1="76" y1="153.8" x2="840" y2="153.8" stroke="#334155" stroke-dasharray="4,4"/>
+  <text x="66" y="157.8" text-anchor="end" class="muted">561K</text>
+  <line x1="76" y1="95.0" x2="840" y2="95.0" stroke="#334155" stroke-dasharray="4,4"/>
+  <text x="66" y="99.0" text-anchor="end" class="muted">747K</text>
+  <rect x="98.7" y="320.0" width="38.0" height="10.0" rx="4" fill="#38BDF8" opacity="0.85"/>
+  <rect x="142.7" y="323.6" width="38.0" height="6.4" rx="4" fill="#10B981"/>
+  <text x="117.7" y="314.0" text-anchor="middle" class="muted">32K</text>
+  <text x="161.7" y="317.6" text-anchor="middle" class="val" fill="#10B981">20K</text>
+  <text x="139.7" y="358" text-anchor="middle" class="label">2024-07</text>
+  <text x="139.7" y="376" text-anchor="middle" class="muted">3 orders (1 failed)</text>
+  <rect x="226.0" y="303.8" width="38.0" height="26.2" rx="4" fill="#38BDF8" opacity="0.85"/>
+  <rect x="270.0" y="307.9" width="38.0" height="22.1" rx="4" fill="#10B981"/>
+  <text x="245.0" y="297.8" text-anchor="middle" class="muted">83K</text>
+  <text x="289.0" y="301.9" text-anchor="middle" class="val" fill="#10B981">70K</text>
+  <text x="267.0" y="358" text-anchor="middle" class="label">2024-08</text>
+  <text x="267.0" y="376" text-anchor="middle" class="muted">7 orders (1 failed)</text>
+  <rect x="353.3" y="125.7" width="38.0" height="204.3" rx="4" fill="#38BDF8" opacity="0.85"/>
+  <rect x="397.3" y="168.2" width="38.0" height="161.8" rx="4" fill="#10B981"/>
+  <text x="372.3" y="119.7" text-anchor="middle" class="muted">650K</text>
+  <text x="416.3" y="162.2" text-anchor="middle" class="val" fill="#10B981">515K</text>
+  <text x="394.3" y="358" text-anchor="middle" class="label">2024-09</text>
+  <text x="394.3" y="376" text-anchor="middle" class="muted">61 orders (11 failed)</text>
+  <rect x="480.7" y="262.1" width="38.0" height="67.9" rx="4" fill="#38BDF8" opacity="0.85"/>
+  <rect x="524.7" y="270.8" width="38.0" height="59.2" rx="4" fill="#10B981"/>
+  <text x="499.7" y="256.1" text-anchor="middle" class="muted">216K</text>
+  <text x="543.7" y="264.8" text-anchor="middle" class="val" fill="#10B981">188K</text>
+  <text x="521.7" y="358" text-anchor="middle" class="label">2024-10</text>
+  <text x="521.7" y="376" text-anchor="middle" class="muted">21 orders (3 failed)</text>
+  <rect x="608.0" y="271.9" width="38.0" height="58.1" rx="4" fill="#38BDF8" opacity="0.85"/>
+  <rect x="652.0" y="287.1" width="38.0" height="42.9" rx="4" fill="#10B981"/>
+  <text x="627.0" y="265.9" text-anchor="middle" class="muted">185K</text>
+  <text x="671.0" y="281.1" text-anchor="middle" class="val" fill="#10B981">136K</text>
+  <text x="649.0" y="358" text-anchor="middle" class="label">2024-11</text>
+  <text x="649.0" y="376" text-anchor="middle" class="muted">20 orders (5 failed)</text>
+  <rect x="735.3" y="307.7" width="38.0" height="22.3" rx="4" fill="#38BDF8" opacity="0.85"/>
+  <rect x="779.3" y="311.5" width="38.0" height="18.5" rx="4" fill="#10B981"/>
+  <text x="754.3" y="301.7" text-anchor="middle" class="muted">71K</text>
+  <text x="798.3" y="305.5" text-anchor="middle" class="val" fill="#10B981">59K</text>
+  <text x="776.3" y="358" text-anchor="middle" class="label">2024-12</text>
+  <text x="776.3" y="376" text-anchor="middle" class="muted">7 orders (1 failed)</text>
+</svg>

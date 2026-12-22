@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" width="920" height="270" role="img" aria-label="MISUO Sales Analytics — End-to-End Architecture">
+  <defs>
+    <style>
+      .title { font: 700 20px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .subtitle { font: 400 13px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; }
+      .label { font: 600 12px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .muted { font: 400 11px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; }
+      .val { font: 700 12px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .kpi-big { font: 700 24px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .kpi-lbl { font: 600 11px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; letter-spacing: 0.6px; }
+    </style>
+  </defs>
+  <rect width="920" height="270" rx="14" fill="#0F172A"/>
+  <rect x="1" y="1" width="918" height="268" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text x="28" y="38" class="title">MISUO Sales Analytics — End-to-End Architecture</text>
+  <text x="28" y="58" class="subtitle">Hybrid Excel BI + zero-dependency Python ETL, automated KPI verification, PII anonymization, and interactive web dashboard.</text>
+  <rect x="26" y="92" width="156" height="138" rx="10" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+  <rect x="26" y="92" width="156" height="30" rx="9" fill="#334155" opacity="0.22"/>
+  <text x="104.0" y="112" text-anchor="middle" class="label" fill="#F8FAFC">1. Raw Source</text>
+  <text x="38" y="144" class="muted">MISUO_Raw_Data.xlsx</text>
+  <text x="38" y="164" class="muted">126 rows · 21 cols</text>
+  <text x="38" y="184" class="muted">Unstructured Arabic</text>
+  <line x1="185" y1="161.0" x2="199" y2="161.0" stroke="#94A3B8" stroke-width="2"/>
+  <polygon points="199,156.0 205,161.0 199,166.0" fill="#94A3B8"/>
+  <rect x="204" y="92" width="156" height="138" rx="10" fill="#1E293B" stroke="#0EA5E9" stroke-width="2"/>
+  <rect x="204" y="92" width="156" height="30" rx="9" fill="#0EA5E9" opacity="0.22"/>
+  <text x="282.0" y="112" text-anchor="middle" class="label" fill="#F8FAFC">2. Excel Analysis</text>
+  <text x="216" y="144" class="muted">MISUO_Sales_Analysis.xlsx</text>
+  <text x="216" y="164" class="muted">120 rows · 24 cols</text>
+  <text x="216" y="184" class="muted">10 Pivots · 13 Charts</text>
+  <text x="216" y="204" class="muted">Optimized (-91% size)</text>
+  <line x1="363" y1="161.0" x2="377" y2="161.0" stroke="#94A3B8" stroke-width="2"/>
+  <polygon points="377,156.0 383,161.0 377,166.0" fill="#94A3B8"/>
+  <rect x="382" y="92" width="156" height="138" rx="10" fill="#1E293B" stroke="#14B8A6" stroke-width="2"/>
+  <rect x="382" y="92" width="156" height="30" rx="9" fill="#14B8A6" opacity="0.22"/>
+  <text x="460.0" y="112" text-anchor="middle" class="label" fill="#F8FAFC">3. Python ETL</text>
+  <text x="394" y="144" class="muted">src/etl.py</text>
+  <text x="394" y="164" class="muted">Trim &amp; normalize labels</text>
+  <text x="394" y="184" class="muted">Bilingual EN/AR map</text>
+  <text x="394" y="204" class="muted">SHA-256 PII masking</text>
+  <line x1="541" y1="161.0" x2="555" y2="161.0" stroke="#94A3B8" stroke-width="2"/>
+  <polygon points="555,156.0 561,161.0 555,166.0" fill="#94A3B8"/>
+  <rect x="560" y="92" width="156" height="138" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="2"/>
+  <rect x="560" y="92" width="156" height="30" rx="9" fill="#10B981" opacity="0.22"/>
+  <text x="638.0" y="112" text-anchor="middle" class="label" fill="#F8FAFC">4. Analytics &amp; QA</text>
+  <text x="572" y="144" class="muted">src/analytics.py + tests/</text>
+  <text x="572" y="164" class="muted">KPI reconciliation</text>
+  <text x="572" y="184" class="muted">Revenue vs. leakage</text>
+  <text x="572" y="204" class="muted">Automated unittest</text>
+  <line x1="719" y1="161.0" x2="733" y2="161.0" stroke="#94A3B8" stroke-width="2"/>
+  <polygon points="733,156.0 739,161.0 733,166.0" fill="#94A3B8"/>
+  <rect x="738" y="92" width="156" height="138" rx="10" fill="#1E293B" stroke="#A78BFA" stroke-width="2"/>
+  <rect x="738" y="92" width="156" height="30" rx="9" fill="#A78BFA" opacity="0.22"/>
+  <text x="816.0" y="112" text-anchor="middle" class="label" fill="#F8FAFC">5. Visual Delivery</text>
+  <text x="750" y="144" class="muted">dashboard/index.html</text>
+  <text x="750" y="164" class="muted">assets/charts/*.svg</text>
+  <text x="750" y="184" class="muted">Interactive filters</text>
+  <text x="750" y="204" class="muted">WCAG AA contrast</text>
+</svg>

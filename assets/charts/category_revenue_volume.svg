@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-label="Product Category Performance: Realized Revenue vs. Order Volume">
+  <defs>
+    <style>
+      .title { font: 700 20px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .subtitle { font: 400 13px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; }
+      .label { font: 600 12px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .muted { font: 400 11px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; }
+      .val { font: 700 12px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .kpi-big { font: 700 24px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .kpi-lbl { font: 600 11px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; letter-spacing: 0.6px; }
+    </style>
+  </defs>
+  <rect width="880" height="360" rx="14" fill="#0F172A"/>
+  <rect x="1" y="1" width="878" height="358" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text x="28" y="38" class="title">Product Category Performance: Realized Revenue vs. Order Volume</text>
+  <text x="28" y="58" class="subtitle">Beds dominate volume (69.2%). Sofas and Tables both have 17 orders, yet Sofas generate 2.19x more realized revenue than Tables.</text>
+  <text x="128" y="110" text-anchor="end" class="label">Beds</text>
+  <rect x="140" y="95" width="530" height="22" rx="5" fill="#1E293B"/>
+  <rect x="140" y="95" width="417.2" height="22" rx="5" fill="#14B8A6"/>
+  <rect x="557.2" y="95" width="112.8" height="22" rx="3" fill="#F43F5E" opacity="0.85"/>
+  <text x="680.0" y="110" class="val">EGP 637.1K realized · 83 ord (avg EGP 9,751)</text>
+  <text x="128" y="150" text-anchor="end" class="label">Sofas</text>
+  <rect x="140" y="135" width="530" height="22" rx="5" fill="#1E293B"/>
+  <rect x="140" y="135" width="139.6" height="22" rx="5" fill="#14B8A6"/>
+  <rect x="279.6" y="135" width="24.9" height="22" rx="3" fill="#F43F5E" opacity="0.85"/>
+  <text x="314.5" y="150" class="val">EGP 213.2K realized · 17 ord (avg EGP 14,778)</text>
+  <text x="128" y="190" text-anchor="end" class="label">Tables</text>
+  <rect x="140" y="175" width="530" height="22" rx="5" fill="#1E293B"/>
+  <rect x="140" y="175" width="63.8" height="22" rx="5" fill="#14B8A6"/>
+  <rect x="203.8" y="175" width="34.9" height="22" rx="3" fill="#F43F5E" opacity="0.85"/>
+  <text x="248.8" y="190" class="val">EGP 97.5K realized · 17 ord (avg EGP 8,871)</text>
+  <text x="128" y="230" text-anchor="end" class="label">Sectionals</text>
+  <rect x="140" y="215" width="530" height="22" rx="5" fill="#1E293B"/>
+  <rect x="140" y="215" width="14.4" height="22" rx="5" fill="#14B8A6"/>
+  <text x="164.4" y="230" class="val">EGP 22.0K realized · 1 ord (avg EGP 22,000)</text>
+  <text x="128" y="270" text-anchor="end" class="label">Chaise Lounges</text>
+  <rect x="140" y="255" width="530" height="22" rx="5" fill="#1E293B"/>
+  <rect x="140" y="255" width="6.5" height="22" rx="5" fill="#14B8A6"/>
+  <text x="156.5" y="270" class="val">EGP 10.0K realized · 1 ord (avg EGP 10,000)</text>
+  <text x="128" y="310" text-anchor="end" class="label">Chairs</text>
+  <rect x="140" y="295" width="530" height="22" rx="5" fill="#1E293B"/>
+  <rect x="140" y="295" width="6.1" height="22" rx="5" fill="#14B8A6"/>
+  <text x="156.1" y="310" class="val">EGP 9.3K realized · 1 ord (avg EGP 9,300)</text>
+</svg>

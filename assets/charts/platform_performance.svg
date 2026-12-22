@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" role="img" aria-label="Sales Platform Economics: Realized Revenue vs. Delivery Leakage">
+  <defs>
+    <style>
+      .title { font: 700 20px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .subtitle { font: 400 13px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; }
+      .label { font: 600 12px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .muted { font: 400 11px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; }
+      .val { font: 700 12px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .kpi-big { font: 700 24px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .kpi-lbl { font: 600 11px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; letter-spacing: 0.6px; }
+    </style>
+  </defs>
+  <rect width="880" height="420" rx="14" fill="#0F172A"/>
+  <rect x="1" y="1" width="878" height="418" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text x="28" y="38" class="title">Sales Platform Economics: Realized Revenue vs. Delivery Leakage</text>
+  <text x="28" y="58" class="subtitle">Homezmart drives 65.0% of orders (78) and 69.3% of gross sales, but carries a 21.8% failure rate and 36.7% delivered on-time rate.</text>
+  <rect x="580" y="24" width="12" height="12" rx="3" fill="#10B981"/>
+  <text x="598" y="34" class="muted">Realized Revenue</text>
+  <rect x="715" y="24" width="12" height="12" rx="3" fill="#F43F5E" opacity="0.85"/>
+  <text x="733" y="34" class="muted">Failed / Returned</text>
+  <text x="128" y="108" text-anchor="end" class="label">Homezmart</text>
+  <rect x="140" y="94" width="565" height="20" rx="5" fill="#1E293B"/>
+  <rect x="140" y="94" width="431.5" height="20" rx="5" fill="#10B981"/>
+  <rect x="571.5" y="94" width="133.5" height="20" rx="3" fill="#F43F5E" opacity="0.88"/>
+  <text x="715.0" y="108" class="val">EGP 868.5K · 78 ord <tspan fill="#F43F5E">(21.8% fail)</tspan></text>
+  <text x="128" y="144" text-anchor="end" class="label">Chic Homes</text>
+  <rect x="140" y="130" width="565" height="20" rx="5" fill="#1E293B"/>
+  <rect x="140" y="130" width="105.6" height="20" rx="5" fill="#10B981"/>
+  <rect x="245.6" y="130" width="12.5" height="20" rx="3" fill="#F43F5E" opacity="0.88"/>
+  <text x="268.1" y="144" class="val">EGP 181.6K · 15 ord <tspan fill="#F59E0B">(13.3% fail)</tspan></text>
+  <text x="128" y="180" text-anchor="end" class="label">Oscar Riten</text>
+  <rect x="140" y="166" width="565" height="20" rx="5" fill="#1E293B"/>
+  <rect x="140" y="166" width="29.9" height="20" rx="5" fill="#10B981"/>
+  <rect x="169.9" y="166" width="5.6" height="20" rx="3" fill="#F43F5E" opacity="0.88"/>
+  <text x="185.5" y="180" class="val">EGP 54.5K · 10 ord <tspan fill="#F59E0B">(10.0% fail)</tspan></text>
+  <text x="128" y="216" text-anchor="end" class="label">Taki</text>
+  <rect x="140" y="202" width="565" height="20" rx="5" fill="#1E293B"/>
+  <rect x="140" y="202" width="32.2" height="20" rx="5" fill="#10B981"/>
+  <rect x="172.2" y="202" width="13.7" height="20" rx="3" fill="#F43F5E" opacity="0.88"/>
+  <text x="196.0" y="216" class="val">EGP 70.7K · 7 ord <tspan fill="#F43F5E">(28.6% fail)</tspan></text>
+  <text x="128" y="252" text-anchor="end" class="label">Suez Direct</text>
+  <rect x="140" y="238" width="565" height="20" rx="5" fill="#1E293B"/>
+  <rect x="140" y="238" width="21.6" height="20" rx="5" fill="#10B981"/>
+  <text x="171.6" y="252" class="val">EGP 33.1K · 4 ord <tspan fill="#10B981">(0.0% fail)</tspan></text>
+  <text x="128" y="288" text-anchor="end" class="label">Facebook</text>
+  <rect x="140" y="274" width="565" height="20" rx="5" fill="#1E293B"/>
+  <rect x="140" y="274" width="11.6" height="20" rx="5" fill="#10B981"/>
+  <rect x="151.6" y="274" width="6.1" height="20" rx="3" fill="#F43F5E" opacity="0.88"/>
+  <text x="167.7" y="288" class="val">EGP 27.2K · 3 ord <tspan fill="#F43F5E">(33.3% fail)</tspan></text>
+  <text x="128" y="324" text-anchor="end" class="label">Manzeli</text>
+  <rect x="140" y="310" width="565" height="20" rx="5" fill="#1E293B"/>
+  <rect x="140" y="310" width="6.3" height="20" rx="5" fill="#10B981"/>
+  <text x="156.3" y="324" class="val">EGP 9.7K · 2 ord <tspan fill="#10B981">(0.0% fail)</tspan></text>
+  <text x="128" y="360" text-anchor="end" class="label">Kemet</text>
+  <rect x="140" y="346" width="565" height="20" rx="5" fill="#1E293B"/>
+  <rect x="140" y="346" width="4.8" height="20" rx="5" fill="#10B981"/>
+  <text x="154.8" y="360" class="val">EGP 7.4K · 1 ord <tspan fill="#10B981">(0.0% fail)</tspan></text>
+</svg>

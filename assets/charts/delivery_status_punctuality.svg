@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-label="Delivery Performance &amp; On-Time Punctuality Audit">
+  <defs>
+    <style>
+      .title { font: 700 20px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .subtitle { font: 400 13px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; }
+      .label { font: 600 12px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .muted { font: 400 11px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; }
+      .val { font: 700 12px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .kpi-big { font: 700 24px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; }
+      .kpi-lbl { font: 600 11px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94A3B8; letter-spacing: 0.6px; }
+    </style>
+  </defs>
+  <rect width="880" height="360" rx="14" fill="#0F172A"/>
+  <rect x="1" y="1" width="878" height="358" rx="13" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text x="28" y="38" class="title">Delivery Performance &amp; On-Time Punctuality Audit</text>
+  <text x="28" y="58" class="subtitle">Separates realized revenue from EGP 255.7K failed-delivery leakage and corrects the on-time denominator to confirmed deliveries.</text>
+  <rect x="28" y="84" width="400" height="248" rx="12" fill="#1E293B" stroke="#334155"/>
+  <text x="48" y="114" class="label">ORDER FULFILLMENT &amp; REVENUE LEAKAGE (N = 120)</text>
+  <rect x="48" y="134" width="288.0" height="28" rx="4" fill="#10B981"/>
+  <rect x="336.0" y="134" width="69.0" height="28" fill="#F43F5E"/>
+  <rect x="405.0" y="134" width="4.0" height="28" rx="3" fill="#F59E0B"/>
+  <circle cx="56" cy="188" r="6" fill="#10B981"/>
+  <text x="72" y="192" class="label">Delivered (Realized)</text>
+  <text x="72" y="208" class="muted">96 orders (80.0%)</text>
+  <text x="408" y="196" text-anchor="end" class="val" fill="#10B981">EGP 989.1K</text>
+  <circle cx="56" cy="230" r="6" fill="#F43F5E"/>
+  <text x="72" y="234" class="label">Failed Delivery (Lost)</text>
+  <text x="72" y="250" class="muted">23 orders (19.2%)</text>
+  <text x="408" y="238" text-anchor="end" class="val" fill="#F43F5E">EGP 255.7K</text>
+  <circle cx="56" cy="272" r="6" fill="#F59E0B"/>
+  <text x="72" y="276" class="label">Returned</text>
+  <text x="72" y="292" class="muted">1 order (0.8%)</text>
+  <text x="408" y="280" text-anchor="end" class="val" fill="#F59E0B">EGP 7.8K</text>
+  <rect x="452" y="84" width="400" height="248" rx="12" fill="#1E293B" stroke="#334155"/>
+  <text x="472" y="114" class="label">ON-TIME DELIVERY METRIC AUDIT</text>
+  <text x="472" y="144" class="label">Original Excel KPI (All 120 rows)</text>
+  <text x="832" y="144" text-anchor="end" class="val" fill="#94A3B8">36.7%</text>
+  <rect x="472" y="152" width="360" height="12" rx="6" fill="#0F172A"/>
+  <rect x="472" y="152" width="132.1" height="12" rx="6" fill="#94A3B8"/>
+  <text x="472" y="177" class="muted">44 / 120 (includes failed)</text>
+  <text x="472" y="198" class="label">Delivered Orders Denominator</text>
+  <text x="832" y="198" text-anchor="end" class="val" fill="#38BDF8">45.8%</text>
+  <rect x="472" y="206" width="360" height="12" rx="6" fill="#0F172A"/>
+  <rect x="472" y="206" width="164.9" height="12" rx="6" fill="#38BDF8"/>
+  <text x="472" y="231" class="muted">44 / 96 delivered</text>
+  <text x="472" y="252" class="label">True Delivered w/ Dates (Recommended)</text>
+  <text x="832" y="252" text-anchor="end" class="val" fill="#14B8A6">47.8%</text>
+  <rect x="472" y="260" width="360" height="12" rx="6" fill="#0F172A"/>
+  <rect x="472" y="260" width="172.1" height="12" rx="6" fill="#14B8A6"/>
+  <text x="472" y="285" class="muted">44 / 92 fully-dated deliveries</text>
+  <text x="472" y="318" class="muted">True avg delivery: 19.3d actual vs. 23.3d expected · Late orders (48): avg +5.77d delay</text>
+</svg>
