@@ -8,8 +8,6 @@
 [![Workbook Optimized](https://img.shields.io/badge/Excel%20Size--91.6%25-38BDF8)](reports/PERFORMANCE_REPORT.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-A78BFA)](LICENSE)
 
-**Author:** Ahmed Mohamed Refaat — [GitHub](https://github.com/ahmedmohamedrefaat1) · [LinkedIn](https://www.linkedin.com/in/ahmedmohamedrefaat1/)
-
 ---
 
 ## 1. Project Overview
@@ -201,8 +199,8 @@ Open `dashboard/index.html` directly in Chrome, Edge, Firefox, or Safari.
 
 ---
 
-## 11. Author
+## Author & Contact
 
-**Ahmed Mohamed Refaat**  
-- **GitHub:** [https://github.com/ahmedmohamedrefaat1](https://github.com/ahmedmohamedrefaat1)
-- **LinkedIn:** [https://www.linkedin.com/in/ahmedmohamedrefaat1/](https://www.linkedin.com/in/ahmedmohamedrefaat1/)
+**Ahmed Mohamed Refaat** ·
+[LinkedIn](https://www.linkedin.com/in/ahmedmohamedrefaat1/) ·
+[GitHub](https://github.com/ahmedmohamedrefaat1)
